@@ -1,6 +1,6 @@
 ---
 name: google-ads-launch-campaign
-description: Launch a Google Ads campaign with PaidSync: Search, Performance Max, Shopping, Display, Demand Gen or YouTube video, with goal, budget, bidding, locations, languages, keywords and ads built as a paused draft the user approves. Use to create, set up or launch a Google Ads campaign.
+description: "Launch a Google Ads campaign with PaidSync: Search, Performance Max, Shopping, Display, Demand Gen or YouTube video, with goal, budget, bidding, locations, languages, keywords and ads built as a paused draft the user approves. Use to create, set up or launch a Google Ads campaign."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: google-ads-keyword-research
-description: Google Ads keyword research with PaidSync using Keyword Planner data: keyword ideas, search volume, competition and bid ranges for the user's country and language, grouped into ad groups with match types and negative keywords. Use for keyword research, keyword ideas or search volume.
+description: "Google Ads keyword research with PaidSync using Keyword Planner data: keyword ideas, search volume, competition and bid ranges for the user's country and language, grouped into ad groups with match types and negative keywords. Use for keyword research, keyword ideas or search volume."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

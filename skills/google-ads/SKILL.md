@@ -1,6 +1,6 @@
 ---
 name: google-ads
-description: Google Ads campaign management with PaidSync: Search, Performance Max, Shopping, Display and YouTube video campaigns, keywords, search terms, negative keywords, responsive search ads, budgets, bidding and Manager (MCC) accounts, plus GAQL queries. Use for anything on Google Ads, AdWords or PPC on Google.
+description: "Google Ads campaign management with PaidSync: Search, Performance Max, Shopping, Display and YouTube video campaigns, keywords, search terms, negative keywords, responsive search ads, budgets, bidding and Manager (MCC) accounts, plus GAQL queries. Use for anything on Google Ads, AdWords or PPC on Google."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

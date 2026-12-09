@@ -1,6 +1,6 @@
 ---
 name: google-ads-performance-max
-description: Google Ads Performance Max (PMax) management with PaidSync: asset groups, audience signals, listing groups, brand exclusions, URL expansion, new customer goal and PMax insights. Use for Performance Max campaigns, PMax asset groups or PMax reporting.
+description: "Google Ads Performance Max (PMax) management with PaidSync: asset groups, audience signals, listing groups, brand exclusions, URL expansion, new customer goal and PMax insights. Use for Performance Max campaigns, PMax asset groups or PMax reporting."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

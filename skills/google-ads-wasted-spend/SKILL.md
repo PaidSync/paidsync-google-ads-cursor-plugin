@@ -1,6 +1,6 @@
 ---
 name: google-ads-wasted-spend
-description: Find Google Ads wasted spend with PaidSync: search terms, keywords and campaigns that spend money with zero conversions, then block them with negative keywords or pause them after a dry run and the user's yes. Use for wasted spend, zero-conversion search terms or a PPC waste check.
+description: "Find Google Ads wasted spend with PaidSync: search terms, keywords and campaigns that spend money with zero conversions, then block them with negative keywords or pause them after a dry run and the user's yes. Use for wasted spend, zero-conversion search terms or a PPC waste check."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

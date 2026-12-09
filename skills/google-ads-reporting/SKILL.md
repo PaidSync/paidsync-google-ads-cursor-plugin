@@ -1,6 +1,6 @@
 ---
 name: google-ads-reporting
-description: Google Ads reporting with PaidSync: performance reports by campaign, ad group, keyword, device, day and conversion action, spend by day, anomaly detection and custom GAQL queries, with ROAS and CPA. Use for a Google Ads report, weekly PPC report or custom Google Ads query.
+description: "Google Ads reporting with PaidSync: performance reports by campaign, ad group, keyword, device, day and conversion action, spend by day, anomaly detection and custom GAQL queries, with ROAS and CPA. Use for a Google Ads report, weekly PPC report or custom Google Ads query."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

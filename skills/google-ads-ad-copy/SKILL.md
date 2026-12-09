@@ -1,6 +1,6 @@
 ---
 name: google-ads-ad-copy
-description: Write Google Ads ad copy with PaidSync: responsive search ads (RSA) headlines and descriptions inside the 30 and 90 character limits, sitelinks and callouts, based on the ads that already perform in the account. Use for Google Ads ad copy, RSA headlines, new ads or refreshing tired ads.
+description: "Write Google Ads ad copy with PaidSync: responsive search ads (RSA) headlines and descriptions inside the 30 and 90 character limits, sitelinks and callouts, based on the ads that already perform in the account. Use for Google Ads ad copy, RSA headlines, new ads or refreshing tired ads."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

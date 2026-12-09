@@ -1,6 +1,6 @@
 ---
 name: google-ads-bidding-budgets
-description: Google Ads bidding and budget optimization with PaidSync: smart bidding (target CPA, target ROAS, maximize conversions), budget pacing, impression share lost to budget, and moving budget to campaigns that convert, each change with before and after values. Use to optimize bids, budgets, ROAS or CPA.
+description: "Google Ads bidding and budget optimization with PaidSync: smart bidding (target CPA, target ROAS, maximize conversions), budget pacing, impression share lost to budget, and moving budget to campaigns that convert, each change with before and after values. Use to optimize bids, budgets, ROAS or CPA."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

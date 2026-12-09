@@ -1,6 +1,6 @@
 ---
 name: google-ads-account-audit
-description: Google Ads audit with PaidSync: a full PPC audit of account structure, conversion tracking, budgets, bidding, quality score, search terms, ad policy issues and wasted spend, with findings ranked by money at stake. Use for a Google Ads audit, account review or health check.
+description: "Google Ads audit with PaidSync: a full PPC audit of account structure, conversion tracking, budgets, bidding, quality score, search terms, ad policy issues and wasted spend, with findings ranked by money at stake. Use for a Google Ads audit, account review or health check."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

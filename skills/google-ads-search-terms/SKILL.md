@@ -1,6 +1,6 @@
 ---
 name: google-ads-search-terms
-description: Google Ads search term report triage with PaidSync: sort new search terms into block, watch and harvest, add negative keywords and exact match keywords after a dry run and the user's yes. Use for a weekly search terms review, negative keywords or keyword harvesting.
+description: "Google Ads search term report triage with PaidSync: sort new search terms into block, watch and harvest, add negative keywords and exact match keywords after a dry run and the user's yes. Use for a weekly search terms review, negative keywords or keyword harvesting."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

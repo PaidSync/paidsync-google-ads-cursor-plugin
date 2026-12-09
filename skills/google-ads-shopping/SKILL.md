@@ -1,6 +1,6 @@
 ---
 name: google-ads-shopping
-description: Google Shopping ads with PaidSync: Shopping campaigns, product groups and product partitions, product performance, inventory filters and bids by product. Use for Google Shopping, shopping ads, product group performance or ecommerce PPC on Google Ads.
+description: "Google Shopping ads with PaidSync: Shopping campaigns, product groups and product partitions, product performance, inventory filters and bids by product. Use for Google Shopping, shopping ads, product group performance or ecommerce PPC on Google Ads."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: google-ads-conversion-tracking
-description: Google Ads conversion tracking with PaidSync: check conversion actions, primary and secondary goals, enhanced conversions, offline conversion imports and conversion value rules, and find silent or duplicate conversions. Use for Google Ads conversion tracking, conversion actions or enhanced conversions.
+description: "Google Ads conversion tracking with PaidSync: check conversion actions, primary and secondary goals, enhanced conversions, offline conversion imports and conversion value rules, and find silent or duplicate conversions. Use for Google Ads conversion tracking, conversion actions or enhanced conversions."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync

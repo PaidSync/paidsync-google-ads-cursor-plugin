@@ -1,6 +1,6 @@
 ---
 name: google-ads-setup
-description: Connect Google Ads to Cursor with PaidSync: sign in to the PaidSync Google Ads MCP server, link a Google Ads account or Manager (MCC) account through Google's OAuth, choose the active account and answer PaidSync plan and support questions. Use for Google Ads setup or when no account is connected.
+description: "Connect Google Ads to Cursor with PaidSync: sign in to the PaidSync Google Ads MCP server, link a Google Ads account or Manager (MCC) account through Google's OAuth, choose the active account and answer PaidSync plan and support questions. Use for Google Ads setup or when no account is connected."
 compatibility: Needs the PaidSync Google Ads MCP server at https://mcp.paidsync.ai/mcp/google-ads with a Google Ads account connected.
 metadata:
   publisher: PaidSync
