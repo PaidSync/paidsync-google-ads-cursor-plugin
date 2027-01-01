@@ -1,10 +1,10 @@
 ---
 name: google-ads-report
-description: Build a Google Ads performance report with PaidSync for a date range.
+description: Write a Google Ads report for a period, against the period before.
 ---
 
 # Google Ads report
 
-1. Confirm the account and the date range.
+1. Name the account. Unless the user named a period, take the last 7 full days against the 7 before.
 2. Follow the `google-ads-reporting` skill.
-3. Lead with spend, conversions, CPA and ROAS against the previous period, then what changed, then three actions.
+3. Lead with what was spent and what came back, then what moved, then one next step. One screen.

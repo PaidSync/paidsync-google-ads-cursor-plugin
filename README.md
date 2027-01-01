@@ -1,16 +1,28 @@
-# Google Ads by PaidSync.ai for Cursor
+# Google Ads by PaidSync.ai, for Cursor and Grok Bot
 
-Campaign management, keyword research, search terms, negative keywords, ad copy, bidding and budgets for Google Ads: Search, Performance Max and Shopping campaigns, PPC audits and ROAS reporting, from Cursor.
+Ask about your Google Ads in plain words and get the answer from your own account. 17 skills tell the agent how to do the job well: what to read, how to judge it, and what to ask before it changes something.
 
-This plugin connects Cursor to your own Google Ads account through PaidSync's hosted Google Ads MCP server, `https://mcp.paidsync.ai/mcp/google-ads`. Every change waits for your approval.
+The plugin connects to your account through PaidSync's hosted Google Ads server, `https://mcp.paidsync.ai/mcp/google-ads`. That server serves Google Ads tools only.
 
-## Install in Cursor
+## Install
 
-1. Open **Customize** in the Cursor sidebar, search for **Google Ads by PaidSync.ai** and click **Install**. Until the listing is live, use the setup without the marketplace below.
-2. Cursor opens PaidSync's sign-in in your browser. Sign in, or create an account (the free plan needs no card), then connect your Google Ads account.
-3. Ask something like "Audit my Google Ads account and rank the problems by money at stake."
+**Cursor**
 
-**Without the marketplace.** Add the server to `.cursor/mcp.json` in your project, or to `~/.cursor/mcp.json` for every project, then open Cursor Settings, MCP, and sign in when Cursor asks:
+1. From the store, once it lists this plugin: open **Customize**, search for **Google Ads by PaidSync.ai** and click **Install**.
+2. From this repository: copy it into `~/.cursor/plugins/local/paidsync-google-ads`, then run **Developer: Reload Window**.
+
+```bash
+git clone https://github.com/PaidSync/paidsync-google-ads-cursor-plugin ~/.cursor/plugins/local/paidsync-google-ads
+```
+
+3. Sign in to PaidSync when Cursor opens the browser, then link your Google Ads on Google's own screen.
+
+**Grok Bot**
+
+1. Open **Connect apps** in the sidebar and search for **Google Ads by PaidSync.ai**, once the store lists it.
+2. Until then, ask your Bot to connect the MCP server `https://mcp.paidsync.ai/mcp/google-ads` and sign in. That gives the tools; the skills come with the plugin.
+
+**Only the connection, in any Cursor project:** add this to `.cursor/mcp.json`.
 
 ```json
 {
@@ -23,67 +35,76 @@ This plugin connects Cursor to your own Google Ads account through PaidSync's ho
 }
 ```
 
-This gives you the Google Ads tools. The skills, commands, rule and agent below come with the plugin.
+PaidSync has a free plan with 30 tasks a month and no card. More: [pricing](https://paidsync.ai/pricing).
 
 ## Try asking
 
 ```text
 Audit my Google Ads account and rank the problems by money at stake.
-Show search terms from the last 30 days that spent money with zero conversions.
-Research keywords for a new search campaign for running shoes in the UK.
-Write 15 responsive search ad headlines based on my best ads.
-How is my Performance Max campaign doing, and what controls can I set?
+Which searches should I block, and where?
+Why is my ad not showing?
+Is Performance Max finding new customers or taking my brand searches?
+Build a Google Search campaign for my business.
 ```
 
-## What the plugin adds
+## What is in it
 
-| Component | What ships |
+| Part | What |
 | --- | --- |
-| MCP server | 1: `paidsync-google-ads`, `https://mcp.paidsync.ai/mcp/google-ads` (see `mcp.json`), Google Ads tools only |
-| Skills | 13, listed below |
+| Connection | `paidsync-google-ads`, one hosted server with Google Ads tools only (`mcp.json`) |
+| Skills | 17, listed below |
 | Commands | 3: `/google-ads-audit`, `/google-ads-report`, `/google-ads-connect` |
 | Agent | 1: `paidsync-google-ads-specialist` |
-| Rule | 1: `use-paidsync-google-ads` (pick the account, read before writing, approval for every change) |
+| Rule | 1: `use-paidsync-google-ads` |
 | Hooks, scripts, binaries | None |
 
-**Skills:**
-- `google-ads`: Google Ads campaign management
-- `google-ads-account-audit`: Google Ads audit
-- `google-ads-wasted-spend`: Find Google Ads wasted spend
-- `google-ads-search-terms`: Google Ads search term report triage
-- `google-ads-keyword-research`: Google Ads keyword research
-- `google-ads-ad-copy`: Write Google Ads ad copy
-- `google-ads-launch-campaign`: Launch a Google Ads campaign
-- `google-ads-bidding-budgets`: Google Ads bidding and budget optimization
-- `google-ads-performance-max`: Google Ads Performance Max (PMax) management
-- `google-ads-shopping`: Google Shopping ads
-- `google-ads-conversion-tracking`: Google Ads conversion tracking
-- `google-ads-reporting`: Google Ads reporting
-- `google-ads-setup`: Connect Google Ads to Cursor
+Commands, the agent and the rule are parts for Cursor. The connection and the skills are for both.
 
-## Approval model
+| Skill | For |
+| --- | --- |
+| `google-ads` | The place to start: one question, a first look, the one thing to do first |
+| `google-ads-account-audit` | Whole account check |
+| `google-ads-wasted-spend` | Money without a result |
+| `google-ads-search-terms` | Searches to block |
+| `google-ads-keyword-research` | Keywords to add |
+| `google-ads-launch-campaign` | New Search campaign |
+| `google-ads-ad-copy` | New ad text |
+| `google-ads-bid-targets` | Target CPA or target ROAS |
+| `google-ads-quality-score` | Clicks too dear, ads too low on the page |
+| `google-ads-performance-max` | Performance Max, own name or new buyers |
+| `google-ads-shopping` | Products in Shopping that lose money |
+| `google-ads-not-showing` | Ads do not show |
+| `google-ads-disapproved-ads` | Ads were refused |
+| `google-ads-recommendations` | Google's recommendations |
+| `google-ads-conversion-tracking` | Results counted right |
+| `google-ads-reporting` | Weekly or monthly report |
+| `google-ads-setup` | Sign in, link the account, help |
 
-- Reads come first. Every change to a Google Ads account is drafted, previewed with a dry run where the tool offers one, and applies only after you say yes.
-- Pausing, removing or disabling needs an explicit confirmation for that exact change.
-- Cursor also asks before it runs each tool unless you turn on auto-run.
-- PaidSync changes campaign settings only. It never moves money or processes payments; billing stays between you and Google.
+## What can change your account
 
-## Network and execution surface
+- **Reading comes first.** The skills read, show the numbers and say what they would change.
+- **The agent is told to change something only when you ask, to show the old and the new value, and to wait for your yes.** That is an instruction to the agent, not a lock. The lock is your app's own approval step: Cursor asks before it runs a tool unless you let it run tools by itself, and Grok Bot shows an approval card when an action needs your OK. Keep that on for PaidSync.
+- **Previews.** Most change tools on this server can run first as a preview that changes nothing. Where one has none, the agent is told to say exactly what will change before it calls it.
+- **Pausing, removing and disabling** are refused by PaidSync unless the call carries an extra confirmation, which the agent is told to add only after your yes.
+- **New campaigns are created paused unless you ask for them live.**
+- **No payments.** PaidSync changes campaign settings, and budgets and bids change what you spend. It never charges a card or pays anyone. Billing stays between you and Google.
 
-- **One network endpoint**: `https://mcp.paidsync.ai/mcp/google-ads`. No local server, no other host.
-- **OAuth in the browser, no keys.** You sign in to PaidSync, then connect Google Ads on Google's own OAuth screen. No API key or token goes in the plugin, your config or the chat.
-- **Nothing runs on your machine.** Skills, commands, the rule and the agent are plain Markdown.
+## Access and data
 
-Details: [Security](https://paidsync.ai/security) · [Privacy](https://paidsync.ai/privacy) · [Terms](https://paidsync.ai/terms) · [SECURITY.md](SECURITY.md)
+- One address: `https://mcp.paidsync.ai/mcp/google-ads`. No local server and no other host.
+- You sign in in the browser. Google Ads is linked on Google's own screen. No key, token or password goes into the plugin, your settings or the chat.
+- Nothing runs on your machine: skills, commands, the rule and the agent are plain text.
+- Disconnect Google Ads in the PaidSync dashboard at any time.
 
-## Links and support
+[Security](https://paidsync.ai/security) · [Privacy](https://paidsync.ai/privacy) · [Terms](https://paidsync.ai/terms) · [SECURITY.md](SECURITY.md) · [Test path for reviewers](REVIEW.md)
 
-- Product: https://paidsync.ai
-- Documentation: https://paidsync.ai/docs
+## Help
+
+- Guides: https://paidsync.ai/docs
 - Support: support@paidsync.ai
 - All platforms in one plugin: https://github.com/PaidSync/paidsync-skill
 
-PaidSync is an independent product. It is not affiliated with, endorsed by or sponsored by Google. Google Ads is a trademark of its owner, used here only to describe compatibility.
+PaidSync is an independent product, not made, sponsored or endorsed by Google. Google Ads, Performance Max and Keyword Planner are trademarks of Google LLC. The names are used here only to say what the plugin works with.
 
 ## License
 
